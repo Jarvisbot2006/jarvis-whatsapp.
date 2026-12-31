@@ -1,0 +1,13 @@
+
+{
+  "name": "jarvis-whatsapp",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp Jarvis",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
